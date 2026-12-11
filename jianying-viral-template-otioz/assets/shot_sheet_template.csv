@@ -1,0 +1,18 @@
+# 分镜表模板（唯一事实源）：mp4 渲染与 OTIOZ 生成都读这张表
+# t=起始秒  d=时长秒  kind=single/split2/tri3/pip/five  photo=素材序号或占位名  motion=zoom/flyL/flyR/flyU/push/spin/flip  note=备注
+# 节奏基线：平均镜头 <=1.2s；爆点段 0.30-0.32s；每 3-4s 出现一次 1.0-1.5s 呼吸长镜
+t,d,kind,photo,motion,note
+0.00,0.85,single,04,zoom,钩子：0.70 起跳放大落定
+0.85,0.75,single,06,flyL,蓄力：左飞入 -8 度甩正
+1.60,0.70,single,21,flyR,蓄力：右飞入 +8 度
+2.30,0.55,single,42,push,递减：1.00 到 1.06
+2.85,0.32,single,47,spin,爆点起手：-12 度甩正
+3.17,0.32,single,53,zoom,爆点：0.32s 连切
+3.49,0.32,single,61,flyU,爆点：下方飞入 6 度
+3.81,0.32,single,76,flyL,爆点：连切
+4.13,0.30,single,04,flyR,爆点最短 0.30s
+4.43,1.20,single,06,push,呼吸长镜：急停 1.2s
+5.63,2.00,split2,21|42|47|53,split2,两图对撞：55% 处换图并对调
+7.63,2.80,five,04|06|21|42|47,five,五图飞入：0.20s 间隔，2-1-2 落位
+10.43,1.40,single,53,zoom,收束：放大定格
+11.83,1.10,single,61,push,结尾呼吸
